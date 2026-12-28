@@ -28,7 +28,7 @@ Under **[Releases](../../releases)**, get `CoachVoltas-0.9.11-EN.zip`.
 
 - The original Assetto Corsa on PC. It does not work with Competizione or EVO.
 - Windows 10 or 11.
-- [Content Manager](https://acstuff.club/app).
+- **[Content Manager](https://acstuff.club/app), for everything to work.** Without it, you cannot join LAN races or watch replays in the game.
 - Custom Shaders Patch (CSP), for automatic setup, full LAN features and replay. Tested on version 0.2.11.
 - A second monitor helps, but is optional.
 

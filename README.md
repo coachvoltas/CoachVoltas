@@ -31,7 +31,7 @@ Em **[Releases](../../releases)**, escolha um:
 
 - Assetto Corsa original, no PC. Não funciona no Competizione nem no EVO.
 - Windows 10 ou 11.
-- [Content Manager](https://acstuff.club/app).
+- **[Content Manager](https://acstuff.club/app), para funcionar 100%.** Sem ele, não dá para entrar numa corrida em LAN nem assistir ao replay no jogo.
 - Custom Shaders Patch (CSP), para o acerto automático, a LAN completa e o replay. Testado na versão 0.2.11.
 - Um segundo monitor ajuda, mas não é obrigatório.
 
