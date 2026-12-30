@@ -12,8 +12,8 @@ Um chefe de equipe para o Assetto Corsa. Ele fala no rádio onde você perdeu te
 
 Em **[Releases](../../releases)**, escolha um:
 
-- `CoachVoltas-0.9.26.zip`: em português, com seis chefes de equipe.
-- `CoachVoltas-0.9.26-EN.zip`: em inglês, com três vozes.
+- `CoachVoltas-0.9.29.zip`: em português, com seis chefes de equipe.
+- `CoachVoltas-0.9.29-EN.zip`: em inglês, com três vozes.
 
 ## O que ele faz
 
