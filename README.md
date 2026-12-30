@@ -12,19 +12,23 @@ Um chefe de equipe para o Assetto Corsa. Ele fala no rádio onde você perdeu te
 
 Em **[Releases](../../releases)**, escolha um:
 
-- `CoachVoltas-0.9.11.zip`: em português, com seis chefes de equipe.
-- `CoachVoltas-0.9.11-EN.zip`: em inglês, com três vozes.
+- `CoachVoltas-0.9.26.zip`: em português, com seis chefes de equipe.
+- `CoachVoltas-0.9.26-EN.zip`: em inglês, com três vozes.
 
 ## O que ele faz
 
 - **Compara cada curva** com o seu recorde, um adversário, o bot ou a volta de um amigo, e diz o motivo da perda: freou cedo, demorou a acelerar e assim por diante.
 - **Fala no rádio**, com vozes gravadas que funcionam sem internet. Se preferir sem piada, marque "Só falas sérias".
-- **Bip de freada** no ponto certo de cada curva, tirado das suas próprias voltas.
-- **Acerta o carro**: pneus, pressão, combustível, câmbio, diferencial e barras. Num servidor público, só recomenda. Não toca no acerto que você fez.
+- **Bip de freada** desde a primeira volta, em pista com linha de corrida. Depois se ajusta às suas voltas.
+- **Modo copiloto**: canta as curvas como no rali e mostra a próxima na tela do jogo.
+- **Acerta o carro**: pneus, asas, molas, amortecedores, barras, marchas, diferencial, freio e o que mais o carro deixar, com os dados do próprio carro. Num servidor público, só recomenda. Não toca no acerto que você fez.
 - **Metas** Fácil, Médio e Difícil para qualquer pista e carro.
-- **Relatório de erros** com o mapa, os gráficos e o vídeo tirado do replay.
-- **Correr com amigos em LAN**, até 16 pilotos: recorde dividido, rádio entre os pilotos e campeonato.
-- **Modos drift e arrancada**, com pontos, tempos de troca de marcha e ranking por pista.
+- **Replay do jogo** direto nos erros, nas disputas e na melhor volta, com câmera à escolha. Os 20 mais recentes ficam guardados.
+- **Relatório de erros** com o mapa e os gráficos.
+- **Tela no jogo** no estilo das transmissões: dá para arrastar, mudar de tamanho e tirar cada bloco.
+- **Parada nos boxes**: o chefe chama por combustível ou pneu, ou você pede.
+- **Correr com amigos em LAN**, até 16 pilotos: recorde dividido, rádio entre os pilotos, campeonato e download da pista ou do carro que faltar.
+- **Modos drift e arrancada**, com pontos, tempos de troca de marcha e ranking por pista. O professor de drift desenha guias na pista e dá nota por curva.
 - **Celular como segunda tela**, pelo navegador, no mesmo Wi-Fi.
 
 ## Precisa ter
@@ -50,15 +54,15 @@ Se o Instalar não funcionar, o `LEIA PRIMEIRO.txt` ensina a copiar as pastas à
 
 Para atualizar, rode o **Instalar** da versão nova por cima. Os recordes ficam em `Documentos\Assetto Corsa\CoachVoltas\dados`, fora da pasta do jogo, e não se perdem.
 
-Para remover, apague `apps\python\CoachVoltas` e `apps\lua\CoachVoltasAcerto`, na pasta do jogo.
+Para remover, apague `apps\python\CoachVoltas`, `apps\lua\CoachVoltasAcerto` e `apps\lua\CoachVoltasTV`, na pasta do jogo.
 
 ## Bom saber
 
 - **O Genésio fala palavrão.** Quem vem escolhido é o Tony. Para trocar: Ajustes > "Corrida agora".
-- **LAN:** todos precisam da mesma versão. O programa pede para liberar a corrida no firewall do Windows e aceita só a sua rede.
+- **LAN:** o melhor é todos na versão mais nova. Os PCs precisam estar na mesma rede. O programa pede para liberar a corrida no firewall do Windows e aceita só a sua rede.
 - **Metas:** parte é calculada. O erro típico é de 1,5% e, em 1 de cada 10 casos, passa de 3,5%.
 - **Pistas de ponto a ponto:** o app ainda não mede a volta nelas.
-- **Pouco testados:** celular, campeonato e gravação de vídeo são novos.
+- **Pouco testados:** professor de drift, copiloto, celular e campeonato são novos.
 
 ## Deu erro?
 

@@ -10,18 +10,21 @@ A race engineer for Assetto Corsa. It tells you on the radio where you lost time
 
 ## Download
 
-Under **[Releases](../../releases)**, get `CoachVoltas-0.9.11-EN.zip`.
+Under **[Releases](../../releases)**, get `CoachVoltas-0.9.26-EN.zip`.
 
 ## What it does
 
 - **Compares every corner** with your record, an opponent, the bot or a friend's lap, and says why you lost time: braked early, late on the throttle and so on.
 - **Talks on the radio**, with three recorded voices that work offline. Don't want jokes? Tick "Serious lines only".
-- **Braking beep** at the right point for each corner, taken from your own laps.
-- **Sets up the car**: tyres, pressures, fuel, gearing, differential and anti-roll bars. On public servers it only recommends. It never touches a setup you made.
+- **Braking beep** from the first lap, on tracks with a racing line. It then adjusts to your own laps.
+- **Sets up the car**: tyres, wings, springs, dampers, anti-roll bars, gears, differential, brakes and whatever else the car allows, using the car's own data. On public servers it only recommends. It never touches a setup you made.
 - **Targets** (Easy, Medium and Hard) for any track and car.
-- **Mistakes report** with the map, graphs and a video taken from the replay.
-- **Race with friends on LAN**, up to 16 drivers: shared track record, driver-to-driver radio and championships.
-- **Drift and drag modes**, with scoring, gear change times and a ranking per track.
+- **The game's own replay**, straight to your mistakes, battles and best lap, with a choice of cameras. The 20 most recent are kept.
+- **Mistakes report** with the map and graphs.
+- **Broadcast-style overlay** in the game: drag, resize or remove each block.
+- **Pit stops**: a warning on screen when fuel or tyres call for a stop, or you can ask for one.
+- **Race with friends on LAN**, up to 16 drivers: shared track record, driver-to-driver radio, championships and download of a missing track or car.
+- **Drift and drag modes**, with scoring, gear change times and a ranking per track. The drift coach draws guides on the track and scores each corner.
 - **Your phone as a second screen**, in the browser, on the same Wi-Fi.
 
 ## You need
@@ -47,15 +50,15 @@ If Install doesn't work, `READ FIRST.txt` explains how to copy the folders by ha
 
 To update, run **Install** from the new version on top of the old one. Records live in `Documents\Assetto Corsa\CoachVoltas\dados`, outside the game folder, so they are kept.
 
-To remove it, delete `apps\python\CoachVoltas` and `apps\lua\CoachVoltasAcerto` in the game folder.
+To remove it, delete `apps\python\CoachVoltas`, `apps\lua\CoachVoltasAcerto` and `apps\lua\CoachVoltasTV` in the game folder.
 
 ## Good to know
 
 - **The project is Brazilian**, so file and folder names are in Portuguese. Everything you see on screen is in English.
-- **LAN:** everyone needs the same version number. The program asks to allow the race through the Windows firewall, for your own network only.
+- **LAN:** it is best if everyone has the latest version. The PCs must be on the same network. The program asks to allow the race through the Windows firewall, for your own network only.
 - **Targets:** some are calculated. The typical error is 1.5%, and in 1 out of 10 cases it is above 3.5%.
 - **Point to point tracks** are not timed yet.
-- **Lightly tested:** phone, championship and video recording are new.
+- **Lightly tested:** drift coach, phone and championship are new.
 
 ## Something broke?
 
