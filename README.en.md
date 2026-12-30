@@ -10,7 +10,7 @@ A race engineer for Assetto Corsa. It tells you on the radio where you lost time
 
 ## Download
 
-Under **[Releases](../../releases)**, get `CoachVoltas-0.9.26-EN.zip`.
+Under **[Releases](../../releases)**, get `CoachVoltas-0.9.29-EN.zip`.
 
 ## What it does
 
